@@ -1,0 +1,13 @@
+### Create Patient
+###
+POST http://localhost:8089/api/add
+Content-Type: application/json
+
+{
+  "name": "Prashant Sharma",
+  "email": "prashantji1255@gmail.com",
+  "address": "Sarafa Chowk",
+  "birthDate": "1993-04-04",
+  "phoneNumber": "+917898484812",
+  "registerDate": "2025-10-19"
+}
