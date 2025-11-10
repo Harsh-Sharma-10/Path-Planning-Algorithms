@@ -21,7 +21,7 @@ import java.util.UUID;
 
 @RestController
 @RequestMapping("/api")
-@Tag(name = "PATIENTS ",description = "API for managing patients and Doctors")  /// Documentation for our API
+@Tag(name = "PATIENTS MANAGEMENT SYSTEMS",description = "API for managing patients and Doctors")  /// Documentation for our API
 public class PatientController {
 
     private final PatientServices patientServices;
@@ -38,7 +38,7 @@ public class PatientController {
          return new ResponseEntity<>(HttpStatus.NOT_FOUND);
     }
     @GetMapping("/patients")
-    @Operation(summary = "Get all patients")
+    @Operation(summary = "Get all the patients of hospital")
     public ResponseEntity<List<PatientResponseDto>> getAllPatients(){
        if(patientServices.getpatients() != null){
            return new ResponseEntity<>(patientServices.getpatients(),HttpStatus.OK);
@@ -47,7 +47,7 @@ public class PatientController {
     }
 
     @PostMapping("/add")
-    @Operation(summary = "adding a patient")
+    @Operation(summary = "adding a patient ")
     public ResponseEntity<PatientResponseDto> addPatient(@Validated({Default.class ,CreatePatientValidationGroup.class}) @RequestBody PatientRequestDto patientRequestDto){
 
             PatientResponseDto p  = patientServices.addPatient(patientRequestDto);

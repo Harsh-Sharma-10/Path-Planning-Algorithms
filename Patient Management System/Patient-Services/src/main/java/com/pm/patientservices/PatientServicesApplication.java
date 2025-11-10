@@ -8,7 +8,6 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-
 @OpenAPIDefinition(
         info = @Info(
                 title = "Patient Management System API",
@@ -21,10 +20,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
         }
 )
 public class PatientServicesApplication {
-
     public static void main(String[] args) {
-
-        SpringApplication.run(PatientServicesApplication.class, args);
+        SpringApplication.run(
+                PatientServicesApplication.class
+                ,args);
     }
-
 }
