@@ -12,8 +12,6 @@
     </annotationProcessing>
     <bytecodeTargetLevel>
       <module name="billing-service" target="17" />
-      <module name="billing-services.main" target="21" />
-      <module name="billing-services.test" target="21" />
     </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">

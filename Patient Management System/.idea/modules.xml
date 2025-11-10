@@ -3,7 +3,6 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Patient Management System.iml" filepath="$PROJECT_DIR$/Patient Management System.iml" />
-      <module fileurl="file://$PROJECT_DIR$/billing-services/billing-services.iml" filepath="$PROJECT_DIR$/billing-services/billing-services.iml" />
     </modules>
   </component>
 </project>
